@@ -146,4 +146,4 @@ Papers + some implementation notes:
 
 MIT
 
-Changes made to implement lab-03 requirement 
+Changes made to implement lab-03 .
